@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Classes - AeroNexa</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('aeronexa_theme');
+            if (savedTheme === 'dark' || (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+</head>
+
+<body>
+
+    
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">Aero<span>Nexa</span></a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="airlines.html">Airlines</a></li>
+                <li><a href="classes.html" class="active-nav-link">Travel Classes</a></li>
+                <li><a href="support.html">Support</a></li>
+                <li><a href="login.html" class="login-link">Login</a></li>
+                <li><a href="registration.html" class="register-link">Register</a></li>
+            </ul>
+
+            
+            <div class="nav-actions">
+                <button type="button" class="theme-toggle" aria-label="Toggle Theme" title="Toggle Theme">
+                    <span class="theme-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                        </svg>
+                    </span>
+                </button>
+
+                <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    
+    <section class="page-header">
+        <h1>Cabin & Travel Classes</h1>
+        <p>Choose the personalized comfort level and luxury experience that suits your journey</p>
+    </section>
+
+    
+    <section>
+        <h2>Experience In The Air</h2>
+        <p class="section-text">
+            Compare cabin amenities, dining options, baggage privileges, and seat pitch across our 4 signature classes.
+        </p>
+
+        <div class="class-grid">
+
+            <div class="class-card">
+                <div style="font-size: 38px; margin-bottom: 15px;">💺</div>
+                <h2>Economy Class</h2>
+                <div class="class-price-tag">Starting from <strong>$65</strong></div>
+                <p>
+                    Affordable travel with ergonomic contoured seating, complimentary baggage allowance, in-flight entertainment, and chef-curated hot meal services.
+                </p>
+                <div style="margin-top: 20px;">
+                    <a href="index.html#booking" class="main-button" style="padding: 9px 18px; font-size: 13.5px;">Book Economy</a>
+                </div>
+            </div>
+
+            <div class="class-card">
+                <div style="font-size: 38px; margin-bottom: 15px;">✨</div>
+                <h2>Premium Economy</h2>
+                <div class="class-price-tag">Starting from <strong>$91</strong></div>
+                <p>
+                    Extra legroom, dedicated cabin zone, wider recliner seats with footrests, priority boarding, and an elevated culinary menu.
+                </p>
+                <div style="margin-top: 20px;">
+                    <a href="index.html#booking" class="main-button" style="padding: 9px 18px; font-size: 13.5px;">Book Premium</a>
+                </div>
+            </div>
+
+            <div class="class-card">
+                <div style="font-size: 38px; margin-bottom: 15px;">🥂</div>
+                <h2>Business Class</h2>
+                <div class="class-price-tag">Starting from <strong>$130</strong></div>
+                <p>
+                    Lie-flat bed seating, private direct aisle access, luxury airport lounge invitations, champagne service, and multi-course à la carte dining on demand.
+                </p>
+                <div style="margin-top: 20px;">
+                    <a href="index.html#booking" class="main-button" style="padding: 9px 18px; font-size: 13.5px;">Book Business</a>
+                </div>
+            </div>
+
+            <div class="class-card">
+                <div style="font-size: 38px; margin-bottom: 15px;">👑</div>
+                <h2>First Class Suites</h2>
+                <div class="class-price-tag">Starting from <strong>$182</strong></div>
+                <p>
+                    The epitome of airborne luxury. Enclosed private suites, personal wardrobe, caviar tastings, onboard shower spas, and dedicated concierge services.
+                </p>
+                <div style="margin-top: 20px;">
+                    <a href="index.html#booking" class="main-button" style="padding: 9px 18px; font-size: 13.5px;">Book First Class</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h2>AeroNexa</h2>
+                <p>Travel beyond boundaries with unparalleled airborne luxury and comfort.</p>
+            </div>
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="airlines.html">Airlines</a>
+            </div>
+            <div class="footer-box">
+                <h3>Contact</h3>
+                <p>📞 +248 4 456 678</p>
+                <p>📧 info@aeronexa.com</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 AeroNexa Air Travel Agency. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    
+    <script src="script.js"></script>
+
+</body>
+
+</html>

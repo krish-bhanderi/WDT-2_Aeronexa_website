@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - AeroNexa Air Travel</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('aeronexa_theme');
+            if (savedTheme === 'dark' || (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+</head>
+
+<body>
+
+    
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">Aero<span>Nexa</span></a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="airlines.html">Airlines</a></li>
+                <li><a href="classes.html">Travel Classes</a></li>
+                <li><a href="support.html">Support</a></li>
+                <li><a href="login.html" class="login-link">Login</a></li>
+                <li><a href="registration.html" class="register-link active-nav-link">Register</a></li>
+            </ul>
+
+            
+            <div class="nav-actions">
+                <button type="button" class="theme-toggle" aria-label="Toggle Theme" title="Toggle Theme">
+                    <span class="theme-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                        </svg>
+                    </span>
+                </button>
+
+                <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    
+    <div class="login-container">
+        <div class="login-box" style="max-width: 500px;">
+            <h1>Create Account</h1>
+            <p style="text-align: center; color: var(--text-secondary); margin-top: -18px; margin-bottom: 24px; font-size: 14.5px;">
+                Join AeroNexa Rewards for exclusive flight discounts & easy bookings.
+            </p>
+
+            <form id="registration-form" novalidate>
+
+                
+                <div class="form-field-group">
+                    <label for="reg-fullname">Full Name</label>
+                    <input type="text" id="reg-fullname" name="fullname" placeholder="Enter your full name" required autocomplete="name">
+                </div>
+
+                
+                <div class="form-field-group">
+                    <label for="reg-email">Email Address</label>
+                    <input type="email" id="reg-email" name="email" placeholder="e.g. traveler@aeronexa.com" required autocomplete="email">
+                </div>
+
+                
+                <div class="form-field-group">
+                    <label for="reg-phone">Mobile Number</label>
+                    <input type="tel" id="reg-phone" name="phone" placeholder="e.g. +1 234 567 8900" required autocomplete="tel">
+                </div>
+
+                
+                <div class="form-field-group">
+                    <label for="reg-password">Password</label>
+                    <div class="input-with-action">
+                        <input type="password" id="reg-password" name="password" placeholder="Create a secure password" required autocomplete="new-password">
+                        <button type="button" class="password-toggle-btn" aria-label="Show password">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                <circle cx="12" cy="12" r="3"></circle>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                
+                <div class="form-field-group">
+                    <label for="reg-confirm-password">Confirm Password</label>
+                    <div class="input-with-action">
+                        <input type="password" id="reg-confirm-password" name="confirm_password" placeholder="Re-type your password" required autocomplete="new-password">
+                        <button type="button" class="password-toggle-btn" aria-label="Show password">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                <circle cx="12" cy="12" r="3"></circle>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                
+                <div style="margin: 16px 0 10px; display: flex; align-items: flex-start; gap: 10px;">
+                    <input type="checkbox" id="reg-terms" name="terms" style="width: auto; margin-top: 3px; accent-color: var(--primary);" required>
+                    <label for="reg-terms" style="font-size: 13px; font-weight: 500; color: var(--text-secondary); line-height: 1.4; margin: 0; cursor: pointer;">
+                        I agree to the <a href="support.html" style="color: var(--primary); text-decoration: none;">Terms of Service</a>, Privacy Policy, and flight booking guidelines.
+                    </label>
+                </div>
+
+                <button type="submit">
+                    <span>Create Account</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </button>
+            </form>
+
+            <p style="text-align:center; margin-top:22px; font-size:14px; color: var(--text-secondary);">
+                Already have an account?
+                <a href="login.html" style="color:var(--primary); font-weight:700; text-decoration:none;">
+                    Login Here &rarr;
+                </a>
+            </p>
+        </div>
+    </div>
+
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h2>AeroNexa</h2>
+                <p>Seamless international flight bookings with world-leading airlines.</p>
+            </div>
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="airlines.html">Airlines</a>
+                <a href="support.html">Support</a>
+            </div>
+            <div class="footer-box">
+                <h3>Contact</h3>
+                <p>📞 +248 4 456 678</p>
+                <p>📧 info@aeronexa.com</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 AeroNexa Air Travel Agency. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    
+    <script src="script.js"></script>
+
+</body>
+
+</html>

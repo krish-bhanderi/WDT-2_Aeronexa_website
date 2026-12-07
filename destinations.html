@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - AeroNexa</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('aeronexa_theme');
+            if (savedTheme === 'dark' || (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+</head>
+
+<body>
+
+    
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">Aero<span>Nexa</span></a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="destinations.html" class="active-nav-link">Destinations</a></li>
+                <li><a href="airlines.html">Airlines</a></li>
+                <li><a href="classes.html">Travel Classes</a></li>
+                <li><a href="support.html">Support</a></li>
+                <li><a href="login.html" class="login-link">Login</a></li>
+                <li><a href="registration.html" class="register-link">Register</a></li>
+            </ul>
+
+            
+            <div class="nav-actions">
+                <button type="button" class="theme-toggle" aria-label="Toggle Theme" title="Toggle Theme">
+                    <span class="theme-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                        </svg>
+                    </span>
+                </button>
+
+                <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    
+    <section class="page-header">
+        <h1>Global Destinations Network</h1>
+        <p>Connecting you with premier cultural capitals, island retreats, and vibrant metropolises worldwide</p>
+    </section>
+
+    
+    <section>
+        <h2>Featured Worldwide Destinations</h2>
+        <p class="section-text">
+            Click on any photo to open our high-resolution gallery preview.
+        </p>
+
+        <form class="section-search" data-section-search data-result-label="destinations"
+            aria-label="Search featured destinations">
+            <label class="visually-hidden" for="featured-destination-search">Search featured destinations</label>
+            <input id="featured-destination-search" type="search" placeholder="Search featured destinations..."
+                autocomplete="off">
+            <button type="submit">Search</button>
+            <p class="section-search-status" aria-live="polite"></p>
+        </form>
+
+        <div class="destination-grid">
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=80"
+                         alt="London"
+                         data-title="London, United Kingdom"
+                         data-desc="Big Ben, historic Parliament, and iconic double-decker buses in the heart of Europe.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>London</h3>
+                    <p>United Kingdom • Europe</p>
+                    <a href="index.html#booking">Book Flights &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1589979481223-deb893043163?auto=format&fit=crop&w=800&q=80"
+                         alt="Seychelles"
+                         data-title="Seychelles Archipelago"
+                         data-desc="Idyllic granitic islands, pristine sands, and lush endemic nature reserves in the Indian Ocean.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Seychelles</h3>
+                    <p>Indian Ocean • Africa</p>
+                    <a href="index.html#booking">Book Flights &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1529260830199-42c24126f198?auto=format&fit=crop&w=800&q=80"
+                         alt="Rome"
+                         data-title="Rome, Italy"
+                         data-desc="The Eternal City showcasing the monumental Colosseum, Vatican city, and piazzas.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Rome</h3>
+                    <p>Italy • Europe</p>
+                    <a href="index.html#booking">Book Flights &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=800&q=80"
+                         alt="Tokyo"
+                         data-title="Tokyo, Japan"
+                         data-desc="Futuristic skyscrapers, Shibuya crossing, historic shrines, and culinary excellence.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Tokyo</h3>
+                    <p>Japan • Asia</p>
+                    <a href="index.html#booking">Book Flights &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80"
+                         alt="Dubai"
+                         data-title="Dubai, United Arab Emirates"
+                         data-desc="Burj Khalifa, luxury shopping, and golden desert dunes in the Middle East.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Dubai</h3>
+                    <p>UAE • Middle East</p>
+                    <a href="index.html#booking">Book Flights &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80"
+                         alt="Paris"
+                         data-title="Paris, France"
+                         data-desc="The City of Light, world-renowned museums, fashion, and haute cuisine.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Paris</h3>
+                    <p>France • Europe</p>
+                    <a href="index.html#booking">Book Flights &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=800&q=80"
+                         alt="New York City"
+                         data-title="New York City, USA"
+                         data-desc="Manhattan skyline, Broadway, Central Park, and non-stop cultural energy.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>New York</h3>
+                    <p>USA • North America</p>
+                    <a href="index.html#booking">Book Flights &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=800&q=80"
+                         alt="Sydney"
+                         data-title="Sydney, Australia"
+                         data-desc="World-famous Sydney Opera House, Harbour Bridge, and Pacific coastal lifestyle.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Sydney</h3>
+                    <p>Australia • Pacific</p>
+                    <a href="index.html#booking">Book Flights &rarr;</a>
+                </div>
+            </div>
+        </div>
+
+        <button type="button" class="show-more-button" data-section-show-more data-initial-count="8"
+            data-item-label="destinations" aria-expanded="false">
+            Show 100 more destinations
+        </button>
+
+        <script>
+            (function () {
+                const additionalDestinations = [
+                    ["Amsterdam","Netherlands","Europe","Canals, cycling streets, and world-class museums."],
+                    ["Athens","Greece","Europe","Ancient landmarks and lively Mediterranean neighborhoods."],
+                    ["Barcelona","Spain","Europe","Gaudi architecture, beaches, and Catalan culture."],
+                    ["Berlin","Germany","Europe","Creative districts, historic monuments, and vibrant nightlife."],
+                    ["Bern","Switzerland","Europe","A preserved old town beside the Aare River."],
+                    ["Budapest","Hungary","Europe","Historic bridges and thermal baths across the Danube."],
+                    ["Copenhagen","Denmark","Europe","Harbor views, Nordic design, and charming canals."],
+                    ["Dublin","Ireland","Europe","Literary heritage, Georgian streets, and lively pubs."],
+                    ["Edinburgh","United Kingdom","Europe","A dramatic castle, festivals, and medieval streets."],
+                    ["Florence","Italy","Europe","Renaissance art, Tuscan cuisine, and iconic architecture."],
+                    ["Istanbul","Turkiye","Europe","A historic meeting point of Europe and Asia."],
+                    ["Lisbon","Portugal","Europe","Hillside tram rides, tiled streets, and Atlantic views."],
+                    ["Madrid","Spain","Europe","Art museums, grand boulevards, and energetic plazas."],
+                    ["Milan","Italy","Europe","Italian fashion, landmark squares, and elegant dining."],
+                    ["Munich","Germany","Europe","Bavarian traditions, gardens, and alpine surroundings."],
+                    ["Nice","France","Europe","Promenades and blue-water scenery on the French Riviera."],
+                    ["Oslo","Norway","Europe","Fjords, museums, and modern Scandinavian design."],
+                    ["Prague","Czechia","Europe","Storybook streets, riverside views, and Gothic landmarks."],
+                    ["Reykjavik","Iceland","Europe","Northern lights, geothermal wonders, and colorful streets."],
+                    ["Seville","Spain","Europe","Flamenco, Moorish palaces, and sunny courtyards."],
+                    ["Stockholm","Sweden","Europe","Island scenery, royal history, and contemporary culture."],
+                    ["Vienna","Austria","Europe","Imperial palaces, classical music, and elegant cafes."],
+                    ["Warsaw","Poland","Europe","A restored old town and a dynamic modern skyline."],
+                    ["Zurich","Switzerland","Europe","A pristine lake, medieval lanes, and alpine day trips."],
+                    ["Abuja","Nigeria","Africa","Modern architecture and green hills in Nigeria's capital."],
+                    ["Accra","Ghana","Africa","Atlantic beaches, colonial history, and lively culture."],
+                    ["Addis Ababa","Ethiopia","Africa","Highland scenery and a rich cultural heritage."],
+                    ["Algiers","Algeria","Africa","Mediterranean waterfronts and historic Casbah lanes."],
+                    ["Cape Town","South Africa","Africa","Table Mountain, vineyards, and oceanfront beauty."],
+                    ["Casablanca","Morocco","Africa","Art Deco avenues and Atlantic coast character."],
+                    ["Dakar","Senegal","Africa","West African music, art, and Atlantic island culture."],
+                    ["Dar es Salaam","Tanzania","Africa","Indian Ocean beaches and a bustling waterfront."],
+                    ["Hurghada","Egypt","Africa","Red Sea reefs, resorts, and desert scenery."],
+                    ["Johannesburg","South Africa","Africa","Museums, markets, and a vibrant urban culture."],
+                    ["Kigali","Rwanda","Africa","Hillside views, clean streets, and cultural landmarks."],
+                    ["Luanda","Angola","Africa","Oceanfront avenues and energetic city life."],
+                    ["Marrakesh","Morocco","Africa","Medina souks, gardens, and ornate riads."],
+                    ["Mauritius","Mauritius","Africa","Turquoise lagoons and lush island landscapes."],
+                    ["Mombasa","Kenya","Africa","Swahili heritage and tropical Indian Ocean beaches."],
+                    ["Nairobi","Kenya","Africa","A wildlife-rich capital with modern African culture."],
+                    ["Tangier","Morocco","Africa","A Mediterranean gateway with a storied port."],
+                    ["Tunis","Tunisia","Africa","A historic medina and Mediterranean charm."],
+                    ["Victoria","Seychelles","Africa","Creole culture and a scenic island harbor."],
+                    ["Zanzibar City","Tanzania","Africa","Stone Town heritage and Spice Island shores."],
+                    ["Bangkok","Thailand","Asia","Golden temples, river life, and renowned street food."],
+                    ["Beijing","China","Asia","Imperial landmarks and a vast modern capital."],
+                    ["Busan","South Korea","Asia","Coastal beaches and colorful hillside districts."],
+                    ["Colombo","Sri Lanka","Asia","Oceanfront parks and a multicultural city center."],
+                    ["Da Nang","Vietnam","Asia","Wide beaches and a gateway to central Vietnam."],
+                    ["Delhi","India","Asia","Monuments, bazaars, and centuries of history."],
+                    ["Hanoi","Vietnam","Asia","Lakeside streets and celebrated Vietnamese cuisine."],
+                    ["Ho Chi Minh City","Vietnam","Asia","A fast-moving city of markets, history, and nightlife."],
+                    ["Hong Kong","Hong Kong","Asia","Iconic skylines, harbor views, and city culture."],
+                    ["Jakarta","Indonesia","Asia","A sprawling capital rich in food and culture."],
+                    ["Kuala Lumpur","Malaysia","Asia","Twin towers, street markets, and diverse cuisine."],
+                    ["Manila","Philippines","Asia","Historic districts and vibrant metropolitan life."],
+                    ["Mumbai","India","Asia","Coastal energy, colonial landmarks, and Bollywood culture."],
+                    ["Osaka","Japan","Asia","Street food, castles, and lively urban districts."],
+                    ["Phuket","Thailand","Asia","Tropical beaches and limestone island scenery."],
+                    ["Seoul","South Korea","Asia","Palaces, technology, fashion, and neighborhood cafes."],
+                    ["Shanghai","China","Asia","Art Deco streets and one of Asia's great skylines."],
+                    ["Singapore","Singapore","Asia","Gardens, waterfronts, and a multicultural food scene."],
+                    ["Taipei","Taiwan","Asia","Night markets, modern towers, and mountain trails."],
+                    ["Baku","Azerbaijan","Asia","A modern waterfront and an ancient walled center."],
+                    ["Tashkent","Uzbekistan","Asia","Central Asian heritage and colorful markets."],
+                    ["Tbilisi","Georgia","Asia","Balcony-lined lanes and hillside sulfur baths."],
+                    ["Abu Dhabi","United Arab Emirates","Middle East","A striking capital with islands and desert culture."],
+                    ["Doha","Qatar","Middle East","Modern architecture beside a traditional waterfront."],
+                    ["Jerusalem","Israel","Middle East","Sacred landmarks and an ancient historic core."],
+                    ["Jeddah","Saudi Arabia","Middle East","Red Sea waterfronts and a historic old town."],
+                    ["Manama","Bahrain","Middle East","Pearl-diving heritage and contemporary city life."],
+                    ["Muscat","Oman","Middle East","Mountain-backed forts and a scenic Arabian Sea coast."],
+                    ["Riyadh","Saudi Arabia","Middle East","Modern towers and Najdi cultural landmarks."],
+                    ["Amman","Jordan","Middle East","Hilltop views and easy access to ancient wonders."],
+                    ["Beirut","Lebanon","Middle East","Mediterranean culture, food, and historic neighborhoods."],
+                    ["Auckland","New Zealand","Pacific","Harbors, volcanoes, and Maori cultural experiences."],
+                    ["Brisbane","Australia","Pacific","Riverside parks and a subtropical climate."],
+                    ["Melbourne","Australia","Pacific","Laneways, arts venues, and coastal neighborhoods."],
+                    ["Perth","Australia","Pacific","Indian Ocean beaches and a relaxed city lifestyle."],
+                    ["Port Vila","Vanuatu","Pacific","Island harbors and tropical South Pacific scenery."],
+                    ["Suva","Fiji","Pacific","A colorful Pacific gateway framed by green hills."],
+                    ["Wellington","New Zealand","Pacific","A compact harbor capital known for culture and food."],
+                    ["Los Angeles","United States","North America","Entertainment landmarks and Pacific coast living."],
+                    ["Miami","United States","North America","Art Deco streets and warm Atlantic beaches."],
+                    ["San Francisco","United States","North America","Bay views, cable cars, and a distinctive skyline."],
+                    ["Toronto","Canada","North America","A diverse waterfront metropolis with bold architecture."],
+                    ["Vancouver","Canada","North America","Ocean, mountains, and a vibrant urban core."],
+                    ["Montreal","Canada","North America","French-inspired streets and year-round festivals."],
+                    ["Mexico City","Mexico","North America","Historic plazas, museums, and celebrated cuisine."],
+                    ["Cancun","Mexico","North America","White-sand beaches and Caribbean turquoise water."],
+                    ["Havana","Cuba","North America","Classic architecture and a colorful music scene."],
+                    ["San Jose","Costa Rica","North America","A cultural gateway to rainforests and volcanoes."],
+                    ["Panama City","Panama","North America","A historic Casco Viejo and a modern waterfront."],
+                    ["Bogota","Colombia","South America","Andean views, museums, and energetic neighborhoods."],
+                    ["Buenos Aires","Argentina","South America","European-inspired boulevards and tango culture."],
+                    ["Lima","Peru","South America","Pacific cliffs and internationally acclaimed cuisine."],
+                    ["Rio de Janeiro","Brazil","South America","Iconic beaches, mountains, and lively festivals."],
+                    ["Santiago","Chile","South America","A cosmopolitan capital beneath the Andes."],
+                    ["Quito","Ecuador","South America","A preserved colonial center set high in the Andes."],
+                    ["Montevideo","Uruguay","South America","Riverside promenades and laid-back city culture."]
+                ];
+
+                const images = [
+                    "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df",
+                    "https://images.unsplash.com/photo-1449824913935-59a10b8d2000",
+                    "https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b",
+                    "https://images.unsplash.com/photo-1519501025264-65ba15a82390",
+                    "https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1",
+                    "https://images.unsplash.com/photo-1496568816309-51d7c20e3b21",
+                    "https://images.unsplash.com/photo-1467269204594-9661b134dd2b",
+                    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+                ];
+
+                const grid = document.querySelector(".destination-grid");
+                additionalDestinations.forEach(([city, country, region, description], index) => {
+                    const card = document.createElement("div");
+                    card.className = "destination-card";
+                    card.setAttribute("data-search-item", "");
+                    card.innerHTML = `
+                        <div class="destination-card-img-wrap">
+                            <img src="${images[index % images.length]}?auto=format&fit=crop&w=800&q=80"
+                                 alt="${city}"
+                                 data-title="${city}, ${country}"
+                                 data-desc="${description}">
+                            <span class="destination-preview-badge">🔍 Click to Preview</span>
+                        </div>
+                        <div class="destination-info">
+                            <h3>${city}</h3>
+                            <p>${country} • ${region}</p>
+                            <a href="index.html#booking">Book Flights &rarr;</a>
+                        </div>`;
+                    grid.appendChild(card);
+                });
+            })();
+        </script>
+    </section>
+
+    
+    <section style="background-color: var(--bg-subtle);">
+        <div class="content-container">
+
+            <div class="content-box" id="europe">
+                <h2>Europe</h2>
+                <p>
+                    London • Rome • Paris • Amsterdam • Frankfurt • Madrid • Barcelona • Zurich • Istanbul • Vienna
+                </p>
+            </div>
+
+            <div class="content-box" id="africa">
+                <h2>Africa</h2>
+                <p>
+                    Seychelles • Mauritius • Nairobi • Cape Town • Johannesburg • Zanzibar • Cairo • Casablanca
+                </p>
+            </div>
+
+            <div class="content-box" id="asia">
+                <h2>Asia</h2>
+                <p>
+                    Mumbai • Delhi • Singapore • Tokyo • Bangkok • Kuala Lumpur • Colombo • Maldives • Hong Kong
+                </p>
+            </div>
+
+            <div class="content-box" id="middle-east">
+                <h2>Middle East</h2>
+                <p>
+                    Dubai • Abu Dhabi • Doha • Muscat • Riyadh • Jeddah • Bahrain
+                </p>
+            </div>
+
+            <div class="content-box" id="australia">
+                <h2>Australia & Pacific</h2>
+                <p>
+                    Sydney • Melbourne • Brisbane • Perth • Auckland • Wellington
+                </p>
+            </div>
+
+            <div class="content-box" id="north-america">
+                <h2>North America</h2>
+                <p>
+                    New York • Los Angeles • Toronto • Vancouver • Miami • San Francisco
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h2>AeroNexa</h2>
+                <p>Your gateway to the world.</p>
+            </div>
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="airlines.html">Airlines</a>
+                <a href="support.html">Support</a>
+            </div>
+            <div class="footer-box">
+                <h3>Contact</h3>
+                <p>📞 +248 4 456 678</p>
+                <p>📧 info@aeronexa.com</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 AeroNexa Air Travel Agency. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    
+    <script src="script.js"></script>
+
+</body>
+
+</html>

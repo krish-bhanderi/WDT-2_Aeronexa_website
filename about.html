@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - AeroNexa</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('aeronexa_theme');
+            if (savedTheme === 'dark' || (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+</head>
+
+<body>
+
+    
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">Aero<span>Nexa</span></a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active-nav-link">About Us</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="airlines.html">Airlines</a></li>
+                <li><a href="classes.html">Travel Classes</a></li>
+                <li><a href="support.html">Support</a></li>
+                <li><a href="login.html" class="login-link">Login</a></li>
+                <li><a href="registration.html" class="register-link">Register</a></li>
+            </ul>
+
+            
+            <div class="nav-actions">
+                <button type="button" class="theme-toggle" aria-label="Toggle Theme" title="Toggle Theme">
+                    <span class="theme-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                        </svg>
+                    </span>
+                </button>
+
+                <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    
+    <section class="page-header">
+        <h1>About AeroNexa</h1>
+        <p>Connecting people, cultures, and continents with elegance and innovation</p>
+    </section>
+
+    
+    <section>
+        <div class="content-container">
+
+            <div class="content-box">
+                <h2>Who We Are</h2>
+                <p>
+                    AeroNexa is a forward-thinking air travel platform engineered to remove the friction
+                    from international aviation. Founded with a vision to streamline flight booking,
+                    connect elite airline alliances, and deliver personalized itineraries, we provide
+                    travelers with unparalleled access to worldwide destinations.
+                </p>
+            </div>
+
+            <div class="content-box">
+                <h2>Our Mission</h2>
+                <p>
+                    Our mission is to provide global travelers with a reliable, transparent, and sophisticated
+                    booking platform. We believe the journey itself should be as rewarding and comfortable as the destination.
+                </p>
+            </div>
+
+            <div class="content-box">
+                <h2>Our Vision</h2>
+                <p>
+                    We envision a borderless world where travelers discover new cultures effortlessly.
+                    By integrating modern digital ticketing, real-time fare comparison, and multi-tier
+                    travel classes, AeroNexa bridges the gap between dreams and discovery.
+                </p>
+            </div>
+
+            <div class="content-box">
+                <h2>Why Travelers Choose AeroNexa</h2>
+                <p>
+                    • <strong>Real-Time Fare Comparison:</strong> Best value guaranteed across trusted airlines.<br>
+                    • <strong>Tiered Cabin Comfort:</strong> Transparent comparisons across Economy, Premium, Business, and First Class.<br>
+                    • <strong>Around-the-Clock Support:</strong> Dedicated concierge assistance available 24/7/365.<br>
+                    • <strong>Curated Global Network:</strong> Exclusive partner routes across 6 continents.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h2>AeroNexa</h2>
+                <p>Making global travel simple, comfortable, and memorable.</p>
+            </div>
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="airlines.html">Airlines</a>
+                <a href="support.html">Support</a>
+            </div>
+            <div class="footer-box">
+                <h3>Contact</h3>
+                <p>📞 +248 4 456 678</p>
+                <p>📧 info@aeronexa.com</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 AeroNexa Air Travel Agency. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    
+    <script src="script.js"></script>
+
+</body>
+
+</html>

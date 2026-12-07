@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroNexa - Luxury & Global Air Travel Agency</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('aeronexa_theme');
+            if (savedTheme === 'dark' || (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+</head>
+
+<body>
+
+    
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">Aero<span>Nexa</span></a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html" class="active-nav-link">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="airlines.html">Airlines</a></li>
+                <li><a href="classes.html">Travel Classes</a></li>
+                <li><a href="support.html">Support</a></li>
+                <li><a href="login.html" class="login-link">Login</a></li>
+                <li><a href="registration.html" class="register-link">Register</a></li>
+            </ul>
+
+            
+            <div class="nav-actions">
+                <button type="button" class="theme-toggle" aria-label="Toggle Theme" title="Toggle Theme">
+                    <span class="theme-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                        </svg>
+                    </span>
+                </button>
+
+                <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Explore The World With AeroNexa</h1>
+            <p>
+                Your journey begins here. Discover breathtaking destinations,
+                compare world-class airline routes, and experience seamless air travel.
+            </p>
+            <a href="#booking" class="main-button">
+                <span>Book Your Flight</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    
+    <section class="global-reach" aria-labelledby="global-reach-title">
+        <div class="global-reach-inner">
+            <div class="global-reach-intro">
+                <span class="global-reach-eyebrow">AeroNexa at a glance</span>
+                <h2 id="global-reach-title">A world of travel, within reach.</h2>
+                <p>
+                    Bringing travelers, trusted airline partners, and destinations together with the reach and support
+                    to make journeys around the world feel simpler.
+                </p>
+            </div>
+
+            <dl class="global-stats">
+                <div class="global-stat">
+                    <dt data-count-to="100" data-count-suffix="M+" aria-label="100 million plus">100M+</dt>
+                    <dd>Travelers served worldwide</dd>
+                </div>
+                <div class="global-stat">
+                    <dt data-count-to="200" data-count-suffix="+" aria-label="200 plus">200+</dt>
+                    <dd>Countries and territories</dd>
+                </div>
+                <div class="global-stat">
+                    <dt data-count-to="30" data-count-suffix="+" aria-label="30 plus">30+</dt>
+                    <dd>Airline partners</dd>
+                </div>
+                <div class="global-stat">
+                    <dt data-count-to="6" aria-label="6">6</dt>
+                    <dd>Continents connected</dd>
+                </div>
+            </dl>
+        </div>
+    </section>
+
+    
+    <section class="slider-section">
+        <h2>Featured Expeditions & Highlights</h2>
+        <p class="section-text">
+            Handpicked escapes curated for luxury, cultural discovery, and unforgettable horizons.
+        </p>
+
+        <div class="aeronexa-slider" aria-roledescription="carousel" aria-label="Featured Destinations">
+            <div class="slider-track">
+
+                
+                <div class="slide active"
+                    style="background-image: url('https://images.unsplash.com/photo-1589979481223-deb893043163?auto=format&fit=crop&w=1400&q=80');">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <span class="slide-badge">Tropical Escape</span>
+                        <h3>Seychelles Archipelago</h3>
+                        <p>Immerse yourself in crystal turquoise waters, granitic boulders, and eco-luxury island
+                            sanctuaries.</p>
+                        <a href="destinations.html" class="main-button"
+                            style="padding: 10px 22px; font-size: 14px;">Explore Island Routes</a>
+                    </div>
+                </div>
+
+                
+                <div class="slide"
+                    style="background-image: url('https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1400&q=80');">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <span class="slide-badge">Heritage & Royal Splendor</span>
+                        <h3>London, United Kingdom</h3>
+                        <p>Stroll alongside the River Thames, admire historic Westminster, and delight in West End
+                            theatre culture.</p>
+                        <a href="destinations.html" class="main-button"
+                            style="padding: 10px 22px; font-size: 14px;">View European Flights</a>
+                    </div>
+                </div>
+
+                
+                <div class="slide"
+                    style="background-image: url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1400&q=80');">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <span class="slide-badge">Futuristic Metropolis</span>
+                        <h3>Dubai Skyline & Desert Oasis</h3>
+                        <p>Marvel at cutting-edge architecture, golden dune excursions, and Michelin-starred dining
+                            experiences.</p>
+                        <a href="destinations.html" class="main-button" style="padding: 10px 22px; font-size: 14px;">Fly
+                            to Middle East</a>
+                    </div>
+                </div>
+
+                
+                <div class="slide"
+                    style="background-image: url('https://images.unsplash.com/photo-1529260830199-42c24126f198?auto=format&fit=crop&w=1400&q=80');">
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <span class="slide-badge">Ancient Grandeur</span>
+                        <h3>Rome, The Eternal City</h3>
+                        <p>Walk through centuries of antiquity from the Roman Forum to the Vatican with premium Italian
+                            airline partners.</p>
+                        <a href="destinations.html" class="main-button"
+                            style="padding: 10px 22px; font-size: 14px;">Explore Italy</a>
+                    </div>
+                </div>
+
+            </div>
+
+            
+            <button type="button" class="slider-nav-btn slider-prev" aria-label="Previous slide">&#10094;</button>
+            <button type="button" class="slider-nav-btn slider-next" aria-label="Next slide">&#10095;</button>
+
+            
+            <div class="slider-dots"></div>
+        </div>
+    </section>
+
+    
+    <section class="booking" id="booking">
+        <h2>Search & Book Your Flight</h2>
+        <p class="section-text">
+            Choose your trip type, destination, travel dates, and class with live validation.
+        </p>
+
+        <form id="flight-booking-form">
+
+            
+            <div class="trip-type">
+                <label>
+                    <input type="radio" name="trip" value="oneway" checked>
+                    One Way
+                </label>
+                <label>
+                    <input type="radio" name="trip" value="roundtrip">
+                    Round Trip
+                </label>
+                <label>
+                    <input type="radio" name="trip" value="multicity">
+                    Multi City
+                </label>
+            </div>
+
+            
+            <div class="booking-grid">
+                <div class="form-group">
+                    <label for="book-from">From</label>
+                    <input type="text" id="book-from" placeholder="Departure City (e.g. London)" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="book-to">To</label>
+                    <input type="text" id="book-to" placeholder="Arrival City (e.g. Seychelles)" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="book-depart">Departure Date</label>
+                    <input type="date" id="book-depart" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="book-return">Return Date</label>
+                    <input type="date" id="book-return" disabled style="opacity: 0.5;">
+                </div>
+            </div>
+
+            
+            <div class="booking-grid">
+                <div class="form-group">
+                    <label for="book-class">Travel Class</label>
+                    <select id="book-class">
+                        <option value="Economy" selected>Economy Class</option>
+                        <option value="Premium Economy">Premium Economy</option>
+                        <option value="Business">Business Class</option>
+                        <option value="First Class">First Class</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="book-passengers">Passengers</label>
+                    <select id="book-passengers">
+                        <option value="1" selected>1 Adult Passenger</option>
+                        <option value="2">2 Adult Passengers</option>
+                        <option value="3">3 Adult Passengers</option>
+                        <option value="4">4 Adult Passengers</option>
+                        <option value="5+">5+ Family / Group</option>
+                    </select>
+                </div>
+
+                
+                <div class="form-group" style="grid-column: span 2;">
+                    <div class="price-preview-card">
+                        <div class="price-preview-info">
+                            <span class="price-badge">🏷️ Cheap Student & Budget Fare</span>
+                            <div class="price-breakdown-text">
+                                Estimated Fare (<span id="price-passengers-label">1 Passenger</span> • <span
+                                    id="price-class-label">Economy Class</span> • <span id="price-trip-label">One
+                                    Way</span>):
+                            </div>
+                        </div>
+                        <div class="price-display">
+                            <span class="price-currency">$</span>
+                            <span class="price-amount" id="dynamic-flight-price">65</span>
+                            <span class="price-suffix">USD</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <button type="submit" class="search-button">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                Search Flights
+            </button>
+
+        </form>
+    </section>
+
+    
+    <section class="features">
+        <h2>Why Choose AeroNexa?</h2>
+        <div class="feature-container">
+            <div class="feature-card">
+                <h3>🌍 Global Destinations</h3>
+                <p>
+                    Connecting 6 continents across Europe, Africa, Asia, Australia, and the Americas.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>✈️ 30+ Airline Partners</h3>
+                <p>
+                    Fly with world-class airlines including Emirates, Qatar Airways, Air Seychelles, and Etihad.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>💺 Flexible Travel Classes</h3>
+                <p>
+                    Tailored comfort from generous Economy to opulent private First Class Suites.
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h3>📞 24/7 Dedicated Support</h3>
+                <p>
+                    Dedicated travel concierges ready to assist with real-time updates and booking queries.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="destinations" id="destinations">
+        <h2>Popular Destinations</h2>
+        <p class="section-text">
+            Click on any destination image to preview it in high resolution.
+        </p>
+
+        <form class="section-search" data-section-search data-result-label="destinations"
+            aria-label="Search popular destinations">
+            <label class="visually-hidden" for="home-destination-search">Search popular destinations</label>
+            <input id="home-destination-search" type="search" placeholder="Search popular destinations..."
+                autocomplete="off">
+            <button type="submit">Search</button>
+            <p class="section-search-status" aria-live="polite"></p>
+        </form>
+
+        <div class="destination-grid">
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=80"
+                        alt="London" data-title="London, United Kingdom"
+                        data-desc="Big Ben, historic Parliament, and iconic double-decker buses in the heart of Europe.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>London</h3>
+                    <p>United Kingdom • Europe</p>
+                    <a href="https://www.visitlondon.com/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1589979481223-deb893043163?auto=format&fit=crop&w=800&q=80"
+                        alt="Seychelles" data-title="Seychelles Archipelago"
+                        data-desc="Idyllic granitic islands, pristine sands, and lush endemic nature reserves.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Seychelles</h3>
+                    <p>Indian Ocean • Africa</p>
+                    <a href="https://www.seychelles.com/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1529260830199-42c24126f198?auto=format&fit=crop&w=800&q=80"
+                        alt="Rome" data-title="Rome, Italy"
+                        data-desc="The Eternal City showcasing the monumental Colosseum, Vatican city, and piazzas.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Rome</h3>
+                    <p>Italy • Europe</p>
+                    <a href="https://www.turismoroma.it/en" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=800&q=80"
+                        alt="Mumbai" data-title="Mumbai, India"
+                        data-desc="The bustling city of dreams, Arabian Sea shores, and the Gateway of India.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Mumbai</h3>
+                    <p>India • Asia</p>
+                    <a href="https://maharashtratourism.gov.in/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80"
+                        alt="Dubai" data-title="Dubai, United Arab Emirates"
+                        data-desc="Futuristic skyscrapers, Dubai Mall, Burj Al Arab, and desert luxury.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Dubai</h3>
+                    <p>UAE • Middle East</p>
+                    <a href="https://www.visitdubai.com/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1512632578888-169bbbc64f33?auto=format&fit=crop&w=800&q=80"
+                        alt="Abu Dhabi" data-title="Abu Dhabi, United Arab Emirates"
+                        data-desc="The stunning white marble domes of the Sheikh Zayed Grand Mosque.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Abu Dhabi</h3>
+                    <p>UAE • Middle East</p>
+                    <a href="https://visitabudhabi.ae/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=800&q=80"
+                        alt="Singapore" data-title="Singapore"
+                        data-desc="Gardens by the Bay Supertrees and Marina Bay architectural innovation.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Singapore</h3>
+                    <p>Singapore • Asia</p>
+                    <a href="https://www.visitsingapore.com/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=800&q=80"
+                        alt="Mauritius" data-title="Mauritius Island"
+                        data-desc="Coral reefs, volcanic peaks, palm lagoons, and French-Creole warmth.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Mauritius</h3>
+                    <p>Indian Ocean • Africa</p>
+                    <a href="https://mauritiusnow.com/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80"
+                        alt="Paris" data-title="Paris, France"
+                        data-desc="The Eiffel Tower, grand boulevards, art museums, and celebrated French cuisine.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Paris</h3>
+                    <p>France • Europe</p>
+                    <a href="https://parisjetaime.com/eng/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=800&q=80"
+                        alt="Tokyo" data-title="Tokyo, Japan"
+                        data-desc="A lively mix of modern city districts, historic temples, and Japanese cuisine.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Tokyo</h3>
+                    <p>Japan • Asia</p>
+                    <a href="https://www.gotokyo.org/en/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=800&q=80"
+                        alt="New York City" data-title="New York City, USA"
+                        data-desc="Manhattan landmarks, Broadway, Central Park, and neighborhoods full of culture.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>New York</h3>
+                    <p>USA • North America</p>
+                    <a href="https://www.nyctourism.com/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=800&q=80"
+                        alt="Sydney Harbour" data-title="Sydney, Australia"
+                        data-desc="The Opera House, Harbour Bridge, coastal walks, and sunny beaches.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Sydney</h3>
+                    <p>Australia • Pacific</p>
+                    <a href="https://www.sydney.com/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?auto=format&fit=crop&w=800&q=80"
+                        alt="Amsterdam canal" data-title="Amsterdam, Netherlands"
+                        data-desc="Canals, historic neighborhoods, cycling routes, and renowned museums.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Amsterdam</h3>
+                    <p>Netherlands • Europe</p>
+                    <a href="https://www.iamsterdam.com/en" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=800&q=80"
+                        alt="Barcelona" data-title="Barcelona, Spain"
+                        data-desc="Gaudi architecture, Mediterranean beaches, markets, and Catalan culture.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Barcelona</h3>
+                    <p>Spain • Europe</p>
+                    <a href="https://www.barcelonaturisme.com/wv3/en/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1541849546-216549ae216d?auto=format&fit=crop&w=800&q=80"
+                        alt="Prague" data-title="Prague, Czechia"
+                        data-desc="A historic old town, Charles Bridge, and striking Gothic architecture.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Prague</h3>
+                    <p>Czechia • Europe</p>
+                    <a href="https://www.visitprague.eu/en" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1514890547357-a9ee288728e0?auto=format&fit=crop&w=800&q=80"
+                        alt="Venice canal" data-title="Venice, Italy"
+                        data-desc="Canals, historic palaces, intimate piazzas, and lagoon islands.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Venice</h3>
+                    <p>Italy • Europe</p>
+                    <a href="https://www.veneziaunica.it/en" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=800&q=80"
+                        alt="Santorini" data-title="Santorini, Greece"
+                        data-desc="Whitewashed villages, caldera views, and Aegean island scenery.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Santorini</h3>
+                    <p>Greece • Europe</p>
+                    <a href="https://www.visitgreece.gr/islands/cyclades/santorini/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80"
+                        alt="Kyoto" data-title="Kyoto, Japan"
+                        data-desc="Traditional streets, tranquil gardens, shrines, and historic temples.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Kyoto</h3>
+                    <p>Japan • Asia</p>
+                    <a href="https://kyoto.travel/en/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=800&q=80"
+                        alt="Bangkok" data-title="Bangkok, Thailand"
+                        data-desc="Grand temples, riverside landmarks, lively markets, and Thai street food.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Bangkok</h3>
+                    <p>Thailand • Asia</p>
+                    <a href="https://www.tourismthailand.org/Destinations/Provinces/Bangkok/219" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80"
+                        alt="Bali" data-title="Bali, Indonesia"
+                        data-desc="Tropical beaches, rice terraces, temples, and volcanic landscapes.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Bali</h3>
+                    <p>Indonesia • Asia</p>
+                    <a href="https://www.indonesia.travel/gb/en/destinations/bali-nusa-tenggara/bali" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1536599018102-9f803c140fc1?auto=format&fit=crop&w=800&q=80"
+                        alt="Hong Kong skyline" data-title="Hong Kong"
+                        data-desc="Harbour panoramas, vibrant neighborhoods, and a rich food scene.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Hong Kong</h3>
+                    <p>China • Asia</p>
+                    <a href="https://www.discoverhongkong.com/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1580060839134-75a5edca2e99?auto=format&fit=crop&w=800&q=80"
+                        alt="Cape Town" data-title="Cape Town, South Africa"
+                        data-desc="Table Mountain, Atlantic coastlines, and colorful historic neighborhoods.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Cape Town</h3>
+                    <p>South Africa • Africa</p>
+                    <a href="https://www.capetown.travel/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1539020140153-e479b8c22e70?auto=format&fit=crop&w=800&q=80"
+                        alt="Marrakech" data-title="Marrakech, Morocco"
+                        data-desc="Historic medina lanes, colorful souks, gardens, and Moroccan cuisine.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Marrakech</h3>
+                    <p>Morocco • Africa</p>
+                    <a href="https://www.visitmorocco.com/en" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1572252009286-268acec5ca0a?auto=format&fit=crop&w=800&q=80"
+                        alt="Cairo" data-title="Cairo, Egypt"
+                        data-desc="A historic capital near the Giza pyramids and the Nile River.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Cairo</h3>
+                    <p>Egypt • Africa</p>
+                    <a href="https://www.experienceegypt.eg/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=800&q=80"
+                        alt="Nairobi" data-title="Nairobi, Kenya"
+                        data-desc="A lively city with cultural attractions and a unique nearby national park.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Nairobi</h3>
+                    <p>Kenya • Africa</p>
+                    <a href="https://magicalkenya.com/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?auto=format&fit=crop&w=800&q=80"
+                        alt="Rio de Janeiro" data-title="Rio de Janeiro, Brazil"
+                        data-desc="Mountain and ocean views, famous beaches, and lively Brazilian culture.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Rio de Janeiro</h3>
+                    <p>Brazil • South America</p>
+                    <a href="https://visit.rio/en/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=800&q=80"
+                        alt="Toronto skyline" data-title="Toronto, Canada"
+                        data-desc="A welcoming waterfront city with diverse neighborhoods and arts venues.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Toronto</h3>
+                    <p>Canada • North America</p>
+                    <a href="https://www.destinationtoronto.com/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=800&q=80"
+                        alt="San Francisco" data-title="San Francisco, USA"
+                        data-desc="Golden Gate views, steep streets, waterfront piers, and vibrant districts.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>San Francisco</h3>
+                    <p>USA • North America</p>
+                    <a href="https://www.sftravel.com/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1519832979-6fa011b87667?auto=format&fit=crop&w=800&q=80"
+                        alt="Vancouver" data-title="Vancouver, Canada"
+                        data-desc="A coastal city framed by mountains, parks, and the Pacific Ocean.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Vancouver</h3>
+                    <p>Canada • North America</p>
+                    <a href="https://www.destinationvancouver.com/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1531218150217-54595bc2b934?auto=format&fit=crop&w=800&q=80"
+                        alt="Los Angeles" data-title="Los Angeles, USA"
+                        data-desc="Beaches, entertainment landmarks, and distinct neighborhoods across the city.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Los Angeles</h3>
+                    <p>USA • North America</p>
+                    <a href="https://www.discoverlosangeles.com/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=800&q=80"
+                        alt="Queenstown" data-title="Queenstown, New Zealand"
+                        data-desc="A lakeside town surrounded by dramatic mountains and outdoor trails.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Queenstown</h3>
+                    <p>New Zealand • Pacific</p>
+                    <a href="https://www.queenstownnz.co.nz/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=800&q=80"
+                        alt="Auckland" data-title="Auckland, New Zealand"
+                        data-desc="A harbor city with volcanic viewpoints, islands, and coastal neighborhoods.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Auckland</h3>
+                    <p>New Zealand • Pacific</p>
+                    <a href="https://www.aucklandnz.com/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=800&q=80"
+                        alt="Delhi" data-title="Delhi, India"
+                        data-desc="Historic forts, lively bazaars, grand avenues, and regional Indian cuisine.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Delhi</h3>
+                    <p>India • Asia</p>
+                    <a href="https://www.incredibleindia.gov.in/en/delhi" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=800&q=80"
+                        alt="Jaipur" data-title="Jaipur, India"
+                        data-desc="The Pink City, known for palace architecture, forts, and colorful markets.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Jaipur</h3>
+                    <p>India • Asia</p>
+                    <a href="https://www.tourism.rajasthan.gov.in/jaipur.html" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1555881400-74d7acaacd8b?auto=format&fit=crop&w=800&q=80"
+                        alt="Lisbon" data-title="Lisbon, Portugal"
+                        data-desc="Hillside streets, historic trams, Atlantic views, and Portuguese food.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Lisbon</h3>
+                    <p>Portugal • Europe</p>
+                    <a href="https://www.visitlisboa.com/en" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?auto=format&fit=crop&w=800&q=80"
+                        alt="Athens" data-title="Athens, Greece"
+                        data-desc="Ancient landmarks, lively city squares, and modern Greek culture.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Athens</h3>
+                    <p>Greece • Europe</p>
+                    <a href="https://www.thisisathens.org/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1516550893923-42d28e5677af?auto=format&fit=crop&w=800&q=80"
+                        alt="Vienna" data-title="Vienna, Austria"
+                        data-desc="Imperial architecture, music heritage, coffee houses, and museums.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Vienna</h3>
+                    <p>Austria • Europe</p>
+                    <a href="https://www.wien.info/en" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+            
+            <div class="destination-card" data-search-item>
+                <div class="destination-card-img-wrap">
+                    <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=800&q=80"
+                        alt="Kuala Lumpur" data-title="Kuala Lumpur, Malaysia"
+                        data-desc="A modern capital with landmark towers, night markets, and varied cuisine.">
+                    <span class="destination-preview-badge">🔍 Click to Preview</span>
+                </div>
+                <div class="destination-info">
+                    <h3>Kuala Lumpur</h3>
+                    <p>Malaysia • Asia</p>
+                    <a href="https://www.malaysia.travel/" target="_blank" rel="noopener noreferrer">Explore Details &rarr;</a>
+                </div>
+            </div>
+
+        </div>
+        <button type="button" class="show-more-button" data-section-show-more data-initial-count="8"
+            data-item-label="destinations"
+            aria-expanded="false">
+            Show 30 more destinations
+        </button>
+    </section>
+
+    
+    <section class="gallery-section">
+        <h2>Curated Travel Gallery</h2>
+        <p class="section-text">
+            Click on any image to open our interactive full-screen gallery lightbox.
+        </p>
+
+        <div class="gallery-carousel">
+            <button type="button" class="gallery-nav gallery-prev" aria-label="Previous travel photos">&#10094;</button>
+            <div class="gallery-grid">
+            <div class="gallery-item" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80"
+                    alt="Parisian Boulevard" data-title="Paris, France"
+                    data-desc="Eiffel Tower standing proud above autumn foliage and Parisian café avenues.">
+                <div class="gallery-overlay">
+                    <h4>Paris, France</h4>
+                    <span>View in Fullscreen &rarr;</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=800&q=80"
+                    alt="Tokyo Night Lights" data-title="Tokyo, Japan"
+                    data-desc="Shinjuku neon illumination, high-speed rail, and culinary traditions.">
+                <div class="gallery-overlay">
+                    <h4>Tokyo, Japan</h4>
+                    <span>View in Fullscreen &rarr;</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=800&q=80"
+                    alt="Sydney Harbour" data-title="Sydney, Australia"
+                    data-desc="Iconic Sydney Opera House and tranquil Pacific harbour waters.">
+                <div class="gallery-overlay">
+                    <h4>Sydney, Australia</h4>
+                    <span>View in Fullscreen &rarr;</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=80"
+                    alt="Tropical Coral Atoll" data-title="Maldives Atoll"
+                    data-desc="Overwater bungalows, vibrant marine life, and sapphire blue waters.">
+                <div class="gallery-overlay">
+                    <h4>Maldives Lagoon</h4>
+                    <span>View in Fullscreen &rarr;</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=800&q=80"
+                    alt="Airplane flying above clouds" data-title="Above the Clouds"
+                    data-desc="A passenger plane gliding through golden light above a blanket of clouds.">
+                <div class="gallery-overlay">
+                    <h4>Above the Clouds</h4>
+                    <span>View in Fullscreen &rarr;</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1569154941061-e231b4725ef1?auto=format&fit=crop&w=800&q=80"
+                    alt="Commercial airplane on the runway" data-title="Ready for Departure"
+                    data-desc="A modern airliner waiting on the apron for its next global journey.">
+                <div class="gallery-overlay">
+                    <h4>Ready for Departure</h4>
+                    <span>View in Fullscreen &rarr;</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=800&q=80"
+                    alt="Passenger airplane seen through terminal window" data-title="Journey Begins"
+                    data-desc="An aircraft framed by the terminal as travelers prepare to take to the skies.">
+                <div class="gallery-overlay">
+                    <h4>Journey Begins</h4>
+                    <span>View in Fullscreen &rarr;</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80"
+                    alt="Bali temple at sunset" data-title="Bali, Indonesia"
+                    data-desc="Ancient Balinese architecture and lush tropical scenery glowing in evening light.">
+                <div class="gallery-overlay">
+                    <h4>Bali, Indonesia</h4>
+                    <span>View in Fullscreen &rarr;</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1485871981521-5b1fd3805eee?auto=format&fit=crop&w=800&q=80"
+                    alt="New York city skyline" data-title="New York, USA"
+                    data-desc="Iconic Manhattan streets and skyscrapers in the city that never sleeps.">
+                <div class="gallery-overlay">
+                    <h4>New York, USA</h4>
+                    <span>View in Fullscreen &rarr;</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=800&q=80"
+                    alt="Santorini coastal village" data-title="Santorini, Greece"
+                    data-desc="Whitewashed hillside homes overlooking the brilliant blue Aegean Sea.">
+                <div class="gallery-overlay">
+                    <h4>Santorini, Greece</h4>
+                    <span>View in Fullscreen &rarr;</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80"
+                    alt="Snowy Swiss mountain landscape" data-title="Swiss Alps"
+                    data-desc="Majestic alpine peaks, crisp snow, and peaceful highland valleys.">
+                <div class="gallery-overlay">
+                    <h4>Swiss Alps</h4>
+                    <span>View in Fullscreen &rarr;</span>
+                </div>
+            </div>
+
+            <div class="gallery-item" tabindex="0" role="button">
+                <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=80"
+                    alt="Sunlit tropical ocean beach" data-title="Island Shores"
+                    data-desc="Clear turquoise water meeting a quiet tropical shoreline beneath the sun.">
+                <div class="gallery-overlay">
+                    <h4>Island Shores</h4>
+                    <span>View in Fullscreen &rarr;</span>
+                </div>
+            </div>
+            </div>
+            <button type="button" class="gallery-nav gallery-next" aria-label="Next travel photos">&#10095;</button>
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h2>AeroNexa</h2>
+                <p>
+                    Making your air journey simple, comfortable, and memorable with premium global connectivity.
+                </p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <a href="about.html">About Us</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="airlines.html">Airlines</a>
+                <a href="classes.html">Travel Classes</a>
+                <a href="support.html">Support</a>
+                <a href="login.html">Login</a>
+                <a href="registration.html">Register</a>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact Us</h3>
+                <p>📞 +248 4 456 678</p>
+                <p>📧 info@aeronexa.com</p>
+                <p>📍 Victoria, Mahé, Seychelles</p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 AeroNexa Air Travel Agency. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Airline Partners - AeroNexa</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('aeronexa_theme');
+            if (savedTheme === 'dark' || (!savedTheme && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+</head>
+
+<body>
+
+    
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <a href="index.html">Aero<span>Nexa</span></a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="airlines.html" class="active-nav-link">Airlines</a></li>
+                <li><a href="classes.html">Travel Classes</a></li>
+                <li><a href="support.html">Support</a></li>
+                <li><a href="login.html" class="login-link">Login</a></li>
+                <li><a href="registration.html" class="register-link">Register</a></li>
+            </ul>
+
+            
+            <div class="nav-actions">
+                <button type="button" class="theme-toggle" aria-label="Toggle Theme" title="Toggle Theme">
+                    <span class="theme-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                        </svg>
+                    </span>
+                </button>
+
+                <button type="button" class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    
+    <section class="page-header">
+        <h1>Our Global Airline Partners</h1>
+        <p>Fly with prestigious, certified international carriers across the globe</p>
+    </section>
+
+    
+    <section>
+        <h2>Trusted Airline Alliances</h2>
+        <p class="section-text">
+            We collaborate with premier carriers ensuring top safety ratings, exceptional cabin service, and extensive
+            flight networks.
+        </p>
+
+        <form class="section-search" data-section-search data-result-label="airline partners"
+            aria-label="Search airline partners">
+            <label class="visually-hidden" for="airline-search">Search airline partners</label>
+            <input id="airline-search" type="search" placeholder="Search airline partners..." autocomplete="off">
+            <button type="submit">Search</button>
+            <p class="section-search-status" aria-live="polite"></p>
+        </form>
+
+        <div class="airline-grid">
+
+            <a href="https://www.airseychelles.com/en" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://logos-world.net/wp-content/uploads/2023/01/Air-Seychelles-Logo.jpg"
+                    alt="Air Seychelles Logo" data-title="Air Seychelles"
+                    data-desc="National airline of the Republic of Seychelles providing inter-island and international connections.">
+                <h3>Air Seychelles</h3>
+            </a>
+
+            <a href="https://www.etihad.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://logos-world.net/wp-content/uploads/2023/01/Etihad-Airways-Logo.png"
+                    alt="Etihad Airways Logo" data-title="Etihad Airways"
+                    data-desc="Abu Dhabi flag carrier offering luxury hospitality and modern Dreamliner aircraft.">
+                <h3>Etihad Airways</h3>
+            </a>
+
+            <a href="https://www.qatarairways.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://logos-world.net/wp-content/uploads/2020/03/Qatar-Airways-Logo-2006-present.jpg"
+                    alt="Qatar Airways Logo" data-title="Qatar Airways"
+                    data-desc="Skytrax World's Best Airline winner operating out of Hamad International Airport.">
+                <h3>Qatar Airways</h3>
+            </a>
+
+            <a href="https://www.emirates.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvrwza-PLXx4dKjxuxuIRtwkqUpVdyVE_hwS9f7GDhhQ&s=10"
+                    alt="Emirates Logo" data-title="Emirates Airline"
+                    data-desc="Connecting Dubai with the world via Boeing 777 and Airbus A380 fleets.">
+                <h3>Emirates</h3>
+            </a>
+
+            <a href="https://www.airmauritius.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc1irdwr20hAtVvFRusnJ1XJT4a-gmGZBnXC0k2sMT-CApp50TdO6UfHM&s=10"
+                    alt="Air Mauritius Logo" data-title="Air Mauritius"
+                    data-desc="Warm Indian Ocean hospitality linking Mauritius with Africa, Asia, and Europe.">
+                <h3>Air Mauritius</h3>
+            </a>
+
+            <a href="https://www.singaporeair.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://logos-world.net/wp-content/uploads/2023/01/Singapore-Airlines-Logo.png"
+                    alt="Singapore Airlines Logo" data-title="Singapore Airlines"
+                    data-desc="Renowned service, KrisFlyer rewards, and cutting-edge A350 aircraft.">
+                <h3>Singapore Airlines</h3>
+            </a>
+
+            <a href="https://www.goindigo.in/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://1000logos.net/wp-content/uploads/2021/07/IndiGo-Logo.jpg" alt="IndiGo Logo"
+                    data-title="IndiGo Airlines"
+                    data-desc="Punctual, affordable, and seamless domestic and international route connectivity.">
+                <h3>IndiGo</h3>
+            </a>
+
+            <a href="https://www.airindia.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://logolook.net/wp-content/uploads/2023/10/Air-India-Logo.png" alt="Air India Logo"
+                    data-title="Air India"
+                    data-desc="India's leading global carrier with non-stop flights to North America, Europe, and Asia.">
+                <h3>Air India</h3>
+            </a>
+
+            <a href="https://www.britishairways.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://mediacentre.britishairways.com/contents/archives/216/86/images/thumb450x350_width/britishairways_21686125301575_thumb.jpg"
+                    alt="British Airways Logo" data-title="British Airways"
+                    data-desc="The United Kingdom's flag carrier, connecting London with destinations around the world.">
+                <h3>British Airways</h3>
+            </a>
+
+            <a href="https://www.ethiopianairlines.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvMF9BhcQG7d_cUPEW7gMuubEuvhcXGYl264bdZ56q1A&s=10"
+                    alt="Ethiopian Airlines Logo" data-title="Ethiopian Airlines"
+                    data-desc="Ethiopia's flag carrier, serving a broad network across Africa and international destinations.">
+                <h3>Ethiopian Airlines</h3>
+            </a>
+
+            <a href="https://www.turkishairlines.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Turkish_Airlines_logo_2019_compact.svg/3840px-Turkish_Airlines_logo_2019_compact.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+                    alt="Turkish Airlines Logo" data-title="Turkish Airlines"
+                    data-desc="Turkey's flag carrier, connecting Istanbul with destinations across the globe.">
+                <h3>Turkish Airlines</h3>
+            </a>
+
+            <a href="https://www.kenya-airways.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/75/Kenya_Airways_Logo.svg"
+                    alt="Kenya Airways Logo" data-title="Kenya Airways"
+                    data-desc="Kenya's flag carrier, connecting Nairobi with destinations across Africa and beyond.">
+                <h3>Kenya Airways</h3>
+            </a>
+
+            <a href="https://www.lufthansa.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.lufthansa.com&sz=128" alt="Lufthansa logo"
+                    data-title="Lufthansa" data-desc="German airline connecting Europe with destinations worldwide.">
+                <h3>Lufthansa</h3>
+            </a>
+
+            <a href="https://www.airfrance.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.airfrance.com&sz=128" alt="Air France logo"
+                    data-title="Air France" data-desc="French airline operating an international passenger network.">
+                <h3>Air France</h3>
+            </a>
+
+            <a href="https://www.klm.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.klm.com&sz=128" alt="KLM logo"
+                    data-title="KLM Royal Dutch Airlines" data-desc="The Netherlands' international airline based in Amsterdam.">
+                <h3>KLM</h3>
+            </a>
+
+            <a href="https://www.cathaypacific.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.cathaypacific.com&sz=128" alt="Cathay Pacific logo"
+                    data-title="Cathay Pacific" data-desc="Hong Kong airline serving destinations across Asia and the world.">
+                <h3>Cathay Pacific</h3>
+            </a>
+
+            <a href="https://www.jal.co.jp/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.jal.co.jp&sz=128" alt="Japan Airlines logo"
+                    data-title="Japan Airlines" data-desc="Japanese carrier connecting domestic and international destinations.">
+                <h3>Japan Airlines</h3>
+            </a>
+
+            <a href="https://www.ana.co.jp/en/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.ana.co.jp&sz=128" alt="All Nippon Airways logo"
+                    data-title="All Nippon Airways" data-desc="Japanese airline with a broad domestic and global network.">
+                <h3>All Nippon Airways</h3>
+            </a>
+
+            <a href="https://www.koreanair.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.koreanair.com&sz=128" alt="Korean Air logo"
+                    data-title="Korean Air" data-desc="South Korean airline connecting Seoul with destinations worldwide.">
+                <h3>Korean Air</h3>
+            </a>
+
+            <a href="https://www.qantas.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://1000logos.net/wp-content/uploads/2017/05/Qantas-Logo.png" alt="Qantas logo"
+                    data-title="Qantas" data-desc="Australian airline serving domestic and international routes.">
+                <h3>Qantas</h3>
+            </a>
+
+            <a href="https://www.airnewzealand.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.airnewzealand.com&sz=128" alt="Air New Zealand logo"
+                    data-title="Air New Zealand" data-desc="New Zealand's national airline with Pacific and global connections.">
+                <h3>Air New Zealand</h3>
+            </a>
+
+            <a href="https://www.united.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.united.com&sz=128" alt="United Airlines logo"
+                    data-title="United Airlines" data-desc="United States airline flying to destinations across the globe.">
+                <h3>United Airlines</h3>
+            </a>
+
+            <a href="https://www.delta.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.delta.com&sz=128" alt="Delta Air Lines logo"
+                    data-title="Delta Air Lines" data-desc="United States airline with an extensive domestic and international network.">
+                <h3>Delta Air Lines</h3>
+            </a>
+
+            <a href="https://www.aa.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.aa.com&sz=128" alt="American Airlines logo"
+                    data-title="American Airlines" data-desc="United States carrier serving destinations across the Americas and beyond.">
+                <h3>American Airlines</h3>
+            </a>
+
+            <a href="https://www.aircanada.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.aircanada.com&sz=128" alt="Air Canada logo"
+                    data-title="Air Canada" data-desc="Canadian airline connecting cities across Canada and internationally.">
+                <h3>Air Canada</h3>
+            </a>
+
+            <a href="https://www.srilankan.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.srilankan.com&sz=128" alt="SriLankan Airlines logo"
+                    data-title="SriLankan Airlines" data-desc="Sri Lanka's national carrier connecting Colombo with global destinations.">
+                <h3>SriLankan Airlines</h3>
+            </a>
+
+            <a href="https://www.thaiairways.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.thaiairways.com&sz=128" alt="Thai Airways logo"
+                    data-title="Thai Airways" data-desc="Thailand's national airline serving regional and international routes.">
+                <h3>Thai Airways</h3>
+            </a>
+
+            <a href="https://www.malaysiaairlines.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.malaysiaairlines.com&sz=128" alt="Malaysia Airlines logo"
+                    data-title="Malaysia Airlines" data-desc="Malaysian carrier linking Kuala Lumpur with cities worldwide.">
+                <h3>Malaysia Airlines</h3>
+            </a>
+
+            <a href="https://www.omanair.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.omanair.com&sz=128" alt="Oman Air logo"
+                    data-title="Oman Air" data-desc="Oman's airline connecting Muscat with destinations across the region and beyond.">
+                <h3>Oman Air</h3>
+            </a>
+
+            <a href="https://www.saudia.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTFWUw40rO82p5TOwTEIm6ZXiyzk-aFgiudDt5l8s98A&s" alt="Saudia logo"
+                    data-title="Saudia" data-desc="Saudi Arabia's national airline serving domestic and international destinations.">
+                <h3>Saudia</h3>
+            </a>
+
+            <a href="https://www.finnair.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.finnair.com&sz=128" alt="Finnair logo"
+                    data-title="Finnair" data-desc="Finnish airline connecting Helsinki with European and international cities.">
+                <h3>Finnair</h3>
+            </a>
+
+            <a href="https://www.iberia.com/" target="_blank" rel="noopener noreferrer" class="airline-card" data-search-item>
+                <img src="https://www.google.com/s2/favicons?domain=www.iberia.com&sz=128" alt="Iberia logo"
+                    data-title="Iberia" data-desc="Spain's flag carrier connecting Europe with destinations in the Americas.">
+                <h3>Iberia</h3>
+            </a>
+
+        </div>
+        <button type="button" class="show-more-button" data-section-show-more data-initial-count="12"
+            data-item-label="airline partners" aria-expanded="false">
+            Show 20 more airline partners
+        </button>
+    </section>
+
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-box">
+                <h2>AeroNexa</h2>
+                <p>Connecting travelers with the world through certified airline partnerships.</p>
+            </div>
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="destinations.html">Destinations</a>
+                <a href="classes.html">Classes</a>
+                <a href="support.html">Support</a>
+            </div>
+            <div class="footer-box">
+                <h3>Contact</h3>
+                <p>📞 +248 4 456 678</p>
+                <p>📧 info@aeronexa.com</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 AeroNexa Air Travel Agency. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    
+    <script src="script.js"></script>
+
+</body>
+
+</html>
